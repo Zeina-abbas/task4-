@@ -1,0 +1,325 @@
+@import url('https://fonts.googleapis.com/css2?family=Gilda+Display&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sofadi+One&family=Special+Gothic+Expanded+One&family=Tajawal:wght@200;300;400;500;700;800;900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: inter;
+}
+
+.button-background {
+    background-color: #8EADD5;
+}
+
+.horizon-space {
+    margin: 0 188px;
+}
+
+.vertical-space {
+    margin-top: 136px;
+}
+
+.main-color {
+    color: #272D38;
+}
+
+.shadowing {
+    box-shadow: 0 0 250px 230px #8EADD53D;
+}
+
+.navbar {
+    margin: 46px 176px 97px 188px;
+
+    .container {
+        .collapse {
+            a {
+                font-size: 18px !important;
+            }
+        }
+    }
+}
+
+.hero {
+    gap: 75px;
+    margin-top: 171px;
+
+    img {
+        max-width: 450px;
+    }
+
+    .description {
+        h1 {
+            max-width: 540px;
+        }
+
+        p {
+            max-width: 525px;
+            margin: 24px 0 39px;
+            font-size: 18px;
+        }
+    }
+
+    button {
+        width: 167px;
+        height: 48px;
+    }
+}
+
+.companies {
+    margin: 157px 0 0;
+
+    p {
+        color: #667085;
+    }
+
+    .container-fluid {
+        max-width: 915px;
+        height: 86px;
+        gap: 115px;
+
+        img {
+            width: 140px;
+        }
+    }
+}
+
+.design {
+    gap: 179px;
+
+    .design-img {
+        max-width: 450px;
+    }
+
+    P {
+        max-width: 392px;
+    }
+
+    .shadowing {
+        position: absolute;
+        right: 0;
+        margin-top: 200px;
+    }
+}
+
+.development {
+    gap: 179px;
+
+    P {
+        max-width: 392px;
+    }
+}
+
+.others-opinion {
+    h1 {
+        max-width: 435px;
+    }
+
+    .carousel-inner {
+        p {
+            max-width: 281px !important;
+        }
+
+        .carousel-item {
+            .cart {
+                padding: 32px;
+                border-radius: 8px !important;
+
+                h2 {
+                    font-size: 18px;
+                }
+
+            }
+
+        }
+    }
+
+    .dots {
+        .single-dot {
+            width: 16px;
+            height: 16px;
+            border: 3px solid #8EADD5;
+
+            &:active {
+                width: 24px;
+                height: 24px;
+                background-color: #8EADD5 !important;
+            }
+        }
+    }
+}
+
+.work-with-us {
+    padding: 0 89px 0 70px;
+    gap: 90px;
+    border-radius: 20px;
+
+    .container {
+        button {
+            width: 167px;
+            height: 48px;
+        }
+    }
+}
+
+footer {
+    .container {
+        padding: 105px 123px;
+
+        .content {
+            h3 {
+                font-size: 18px;
+                margin-bottom: 32px !important;
+            }
+
+            p {
+                width: 189px;
+            }
+        }
+    }
+}
+
+.carousel-item {
+    transition: none !important;
+}
+
+.carousel-inner {
+    transition: none !important;
+}
+
+.carousel-indicators {
+    display: none;
+}
+
+@media screen and (max-width:992px) {
+    .horizon-space {
+        margin: 0 24px !important;
+    }
+
+    .vertical-space {
+        margin-top: 120px !important;
+    }
+
+    .shadowing {
+        width: 50px;
+        box-shadow: 0 0 100px 150px #8EADD53D;
+    }
+
+    .navbar {
+        margin: 48px 0 !important;
+        padding: 0 24px !important;
+
+        .container {
+            .logo {
+                text-transform: capitalize;
+            }
+
+            .list {
+                display: block;
+            }
+        }
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 167px !important;
+
+        .description {
+            margin: 0 auto;
+
+            p {
+                max-width: 378px;
+                margin: 24px 0;
+            }
+        }
+    }
+
+    .companies {
+        margin: 120px 0 88px;
+
+        .container-fluid {
+            gap: 29px;
+            margin: 0 24px;
+            padding: 24px 16px !important;
+
+            img {
+                width: 70px;
+            }
+        }
+    }
+
+    .design {
+        flex-direction: column;
+        gap: 24px;
+        text-align: center;
+
+        .design-img {
+            width: 375px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+
+            p {
+                font-size: 14px;
+            }
+        }
+
+        .shadowing {
+            margin-top: 700px;
+        }
+    }
+
+    .horizon-arrow {
+        display: none;
+    }
+
+    .vertical-arrow {
+        display: block;
+    }
+
+    .development {
+        flex-direction: column;
+        gap: 24px;
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+
+            p {
+                font-size: 14px;
+            }
+        }
+    }
+
+    /* 
+    .others-opinion {
+    } */
+    .work-with-us {
+        padding: 56px 35px 48px;
+        text-align: center;
+
+        img {
+            display: none;
+        }
+
+        container {
+            h1 {
+                width: 309px;
+            }
+        }
+    }
+
+    footer {
+        .container {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 72px;
+        }
+    }
+}
